@@ -1,0 +1,22 @@
+# Private tokens and credentials (NEVER upload to GitHub)
+.streamlit/secrets.toml
+.env
+
+# Python virtual environments and cache files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+mlenv/
+
+# Local DuckDB / temporary data or model downloads
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.joblib
+*.joblib.gz
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
